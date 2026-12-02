@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*~
+%.pid
+.env
+.venv/
+venv/
+env/
+*.egg-info/
+
+# DB & Data
+*.db
+*.sqlite
+data/chinook.db
+logs/*.log
+evaluation_report.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# LLM models
+models/
+
+# Ruff cache
+.ruff_cache/
+
+# Testing
+.pytest_cache/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store

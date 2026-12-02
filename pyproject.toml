@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "nl2sql-chatbot"
+version = "1.0.0"
+description = "Rule-based NL-to-SQL chatbot with local model fallback"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit==1.40.0",
+    "sqlalchemy==2.0.35",
+    "pandas==2.2.3",
+    "python-dotenv==1.0.1",
+    "faker==30.8.2",
+    "jinja2==3.1.4",
+    "loguru==0.7.2",
+    "tenacity==9.0.0",
+    "transformers==4.45.2",
+    "torch==2.4.1",
+]
+
+[project.toml.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100
