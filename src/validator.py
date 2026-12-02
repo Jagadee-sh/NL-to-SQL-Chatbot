@@ -75,7 +75,7 @@ def validate(sql: str) -> Tuple[bool, str]:
             in_quote = not in_quote
         elif char == ";" and not in_quote:
             semicolon_count += 1
-    if semicolon_count > 1:
+    if semicolon_count >= 1:
         return False, "Multiple SQL statements are not allowed"
 
     # Additional: allow safe aggregate functions but warn on others
